@@ -794,6 +794,13 @@ nadie.
     "La hipocresía no es necesariamente intencional" cambiada a pedido de Tomás por una
     del embalse con poca agua (`la-hipocresia-embalse.jpg`); la anterior era
     `v1784768888/el-agua-que-no-les-alcanza.png`, por si hay que volver.
+  - 29/11/2026: Search Console marcó páginas sin indexar. Revisado con Tomás: los 404
+    eran `/blog/${a.slug}` (lo sacó Google del JavaScript viejo, ya no existe),
+    `/cdn-cgi/l/email-protection` (Cloudflare esconde el mail), `/api/contact` y
+    `/api/subscribe` (solo POST); se agregaron `Disallow` en `public/robots.txt`. La
+    "redirección" es `http://` → `https://` (normal). Las notas con dirección limpia
+    aparecían rastreadas el 24/11 pero todavía sin indexar: normal tras el cambio de
+    direcciones del 21/11; se verificó que dan 200, canonical propio y sin `noindex`.
   - Estado al 23/11/2026: hechos los 12 arreglos de Prioridad 1 y casi toda la
     Prioridad 2. Quedan (dependen de Tomás): testimonios en texto, pedido mínimo,
     reemplazar la FAQ por las 15 del Gran Manual Interno si quiere, video horizontal,
