@@ -1,5 +1,12 @@
 # Puesto de Palta. Cloudflare agrega arriba sus reglas para robots de IA.
+# /api/contact, /api/subscribe y /api/cron solo reciben formularios o el aviso
+# automático: no son páginas. /cdn-cgi/ es de Cloudflare (protección del mail).
+# /api/blog queda permitido porque el inicio y el blog lo usan para mostrar las notas.
 User-agent: *
 Allow: /
+Disallow: /api/contact
+Disallow: /api/subscribe
+Disallow: /api/cron
+Disallow: /cdn-cgi/
 
 Sitemap: https://puestodepalta.com/sitemap.xml
