@@ -193,6 +193,27 @@ Creado el 5/11/2026. Actualizar la sección 4 en cada sesión de redes.
     nota no puede depender solo de la historia; en el texto del Reel de cada nota, poner
     "el link, en la bio", con la bio apuntando al blog. Se le avisó a Tomás para que se lo
     pase a Pipi. Lo del 11/12 (Apreciación paltera en Reel) queda reforzado por los 867.
+  - **30/11/2026** (competidores del 31/10 al 29/11 y la semana del 23 al 29/11).
+    Seguidores: @paltasagrada 57.261 (-22), @lapalteria10 55.959 (+55), @labellapalta
+    8.758 (-1), @frutiverdu 6.940 (+3). La Paltería: 8 Reels y 2 posts en 30 días, con 83
+    likes y 4,5 comentarios de promedio (sube después de tres semanas en baja: 112, 88,
+    76, 83). En la semana, 3 Reels: "Paltas de 1 kg", una palta gigante brasileña "90%
+    pulpa" con "stock muy limitado" (207 interacciones y 22 comentarios, lo mejor de su
+    mes), una receta de sushi en casa (112) y un video de humor (76). La Bella Palta: 1
+    post para empresas (2 likes). Palta Sagrada y Frutiverdu no publicaron nada.
+  - Propios, misma revisión: 12.936 seguidores el 28/11 (+106 desde el 21/11). Alcance de
+    la cuenta: de 1.270 a 2.280 por día del 22 al 28/11 (casi igual que la semana
+    anterior). 5 Reels, ningún post y sin anuncios: desayuno (25/11, otra cuenta), 1.398 y
+    10 guardados; "especialista cerca" (23/11), 335; "Recordatorio" (24/11), 348; reacción
+    de Tom (27/11), 272; receta tricolor (28/11, otra cuenta), 357 en un día y medio. 4 de
+    5 entre las 19 y las 21 h (el otro, 18:13). De la semana anterior: donas de sushi
+    1.078, omelette 667, notas ESPAÑA y ADULTERADO 323 y 300, palta madurando 914.
+    Historias: 19 del 22 al 28/11 (ninguna el 22 ni el 23), unas 47 personas cada una.
+    TikTok: Metricool ya trae datos (TKEV01 videos, TKEV02 reproducciones, TKEV07
+    seguidores): 23 videos del 31/10 al 29/11, los mismos días que los Reels de
+    Instagram, 10.865 reproducciones (unas 470 por video) y 57 seguidores el 28/11.
+  - Sin cambios al plan (30/11). Para mirar el 7/12: la reacción de Tom del 27/11 va por
+    272, lejos de la mediana de las anteriores (1.895).
 - [x] **Calendario de diciembre 2026 a febrero 2027** (pedido y hecho el 5/11/2026;
   versiones 4 y 5 el 7/11/2026; la 5 está más abajo, en su propio punto).
   - Planilla "Calendario de contenidos PdP — dic 2026 a feb 2027" (desde el 13/11 en REDES >
