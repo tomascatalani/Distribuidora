@@ -214,6 +214,37 @@ Creado el 5/11/2026. Actualizar la sección 4 en cada sesión de redes.
     Instagram, 10.865 reproducciones (unas 470 por video) y 57 seguidores el 28/11.
   - Sin cambios al plan (30/11). Para mirar el 7/12: la reacción de Tom del 27/11 va por
     272, lejos de la mediana de las anteriores (1.895).
+  - **7/12/2026** (competidores del 7/11 al 6/12 y la semana del 30/11 al 6/12).
+    Seguidores: @paltasagrada 57.243 (-18), @lapalteria10 56.006 (+47), @labellapalta
+    8.761 (+3), @frutiverdu 6.951 (+11). La Paltería: 9 Reels y 2 posts en 30 días, con
+    117 likes y 7 comentarios de promedio (subió de 83 por la palta de 1 kg). En la
+    semana, 1 post y 1 Reel: una foto de la misma palta brasileña de 1 kg, "stock super
+    limitado" (5/12, 256 interacciones y 12 comentarios; su foto para pedir por WhatsApp
+    del 18/11 había juntado 14), y un Reel con su vendedora pidiendo comentarios con una
+    banderita (113 y 5 comentarios). El Reel de la palta de 1 kg (28/11) ya va por 320
+    interacciones y 39 comentarios, lo más alto que le vimos. La Bella Palta: 2 posts de
+    temporada para negocios (duraznos, helados), con 1 y 2 likes. Frutiverdu: 1 post sobre
+    las Fiestas (5 likes). Palta Sagrada: nada en el feed.
+  - Propios, misma revisión: 12.975 seguidores el 5/12 (+39 desde el 28/11: por primera
+    vez, La Paltería sumó más). Alcance de la cuenta: de 740 a 1.710 por día del 29/11 al
+    4/12 (la semana anterior, 1.270 a 2.280). 4 Reels, 1 carrusel y 1 post, sin
+    anuncios: meme de Tom con los pedidos (4/12, 21:06), 1.452; receta de ensaladas de
+    otra cuenta (2/12), 273, con 7 guardados y 5 compartidos; Reel de la nota (30/11),
+    263; Día del Suelo con los productores nombrados (5/12, 18:21), 94 en su primer día.
+    Carrusel de la nota (1/12), 278: el primero de diciembre, debajo de la vara de 450.
+    Post con el dato de las 47 variedades (3/12, salió a las 18 h), 130. De antes: receta
+    tricolor 607, reacción de Tom del 27/11 355 (no repuntó), desayuno 1.438, donas de
+    sushi 1.112, palta madurando 926. Historias: Metricool registra 18 del 29/11 al 5/12,
+    de unas 37 personas cada una. TikTok: 21 videos del 7/11 al 6/12, unas 420
+    reproducciones cada uno, y 63 seguidores el 5/12.
+  - Cambio al plan (7/12): cuando entre algo distinto (palta de otra zona, la primera caja
+    de una temporada, otro tamaño), mostrarlo esa semana con Tom contando la diferencia.
+    Se suma; no cambia nada de la planilla. Para mirar el 14/12: el Reel del Día del Suelo.
+  - Planilla al 7/12 (leída en el Drive): ya está en uso. 9 filas en Publicado y los
+    primeros 5 archivos FINAL detectados por el script (30/11, 2/12, 3/12, 4/12 y 5/12).
+    Quedaron sin pasar a Publicado el post del 3/12 (sigue en Borrador en Metricool) y el
+    Reel del 5/12 (Listo para subir). La Apreciación paltera del 11/12 sigue como carrusel
+    (se le recordó a Tomás). En la web salieron las notas del 15/11, 19/11 y 29/11.
 - [x] **Calendario de diciembre 2026 a febrero 2027** (pedido y hecho el 5/11/2026;
   versiones 4 y 5 el 7/11/2026; la 5 está más abajo, en su propio punto).
   - Planilla "Calendario de contenidos PdP — dic 2026 a feb 2027" (desde el 13/11 en REDES >
