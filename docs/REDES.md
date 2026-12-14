@@ -245,6 +245,42 @@ Creado el 5/11/2026. Actualizar la sección 4 en cada sesión de redes.
     Quedaron sin pasar a Publicado el post del 3/12 (sigue en Borrador en Metricool) y el
     Reel del 5/12 (Listo para subir). La Apreciación paltera del 11/12 sigue como carrusel
     (se le recordó a Tomás). En la web salieron las notas del 15/11, 19/11 y 29/11.
+  - **14/12/2026** (competidores del 14/11 al 13/12 y la semana del 7 al 13/12).
+    Seguidores: @paltasagrada 57.215 (-28), @lapalteria10 56.071 (+65), @labellapalta
+    8.754 (-7), @frutiverdu 6.962 (+11). La Paltería: 8 Reels y 3 posts en 30 días, con
+    160 likes y 11 comentarios de promedio (117 la semana anterior), empujado por la foto
+    de la palta de 1 kg del 5/12, que siguió creciendo: 619 interacciones y 47 comentarios
+    (256 hace una semana; desde afuera no se ve si tuvo anuncios). El Reel de la misma
+    palta (28/11) va por 350. En la semana, 2 Reels y 1 post: la despedida de año con su
+    equipo (7/12, 273 interacciones y 15 comentarios), el aceite de palta (11/12, 30) y un
+    carrusel con sus zonas de envío (9/12, 14). La Bella Palta: 2 posts de temporada para
+    negocios (jugos y compras mayoristas), 4 likes cada uno. Frutiverdu y Palta Sagrada:
+    nada en el feed.
+  - Propios, misma revisión: 12.990 seguidores el 12/12 (+15 desde el 5/12; La Paltería
+    creció más por segunda semana). Alcance de la cuenta: de 350 a 2.670 por día del 6 al
+    12/12, con picos el 9 y el 12/12 (días de recetas). 4 Reels, 1 carrusel y 1 post, sin
+    anuncios: hummus de palta de otra cuenta (9/12, 20 h), 3.795, 142 guardados y 54
+    compartidos (lo que más llegó desde el sándwich del 3/11, 10.836, y lo más guardado
+    desde el hummus del 21/10; ese día entraron 10 seguidores); papa y queso de otra
+    cuenta (12/12, 18:53), 1.772 en un día y medio, 38 guardados; Tom especialista con los
+    exportadores (7/12, 22:25), 316; Apreciación paltera en video, un stop motion (11/12,
+    20:30), 252. Carrusel de las Fiestas (8/12, 20 h), 302; post del dato de 1926 (10/12,
+    17:30), 179. De antes: Día del Suelo 331 (94 el primer día), meme de Tom 1.543,
+    carrusel del 1/12 300, post del 3/12 206, receta tricolor 631. Historias: 24 del 7 al
+    12/12, unas 30 personas cada una. TikTok: 21 videos del 14/11 al 13/12, unas 410
+    reproducciones cada uno, y 67 seguidores el 11/12.
+  - Sin cambios al plan (14/12). Los dos primeros carruseles de diciembre (1/12 y 8/12)
+    van por 300 y 302, debajo de la vara de 450: se decide el 4/1, con todos. La
+    Apreciación paltera del 11/12 salió en video (lo que se había pedido el 16/11), pero
+    con otro contenido que el del 13/11 y llegó a menos: con uno solo no alcanza para
+    concluir. Se sugirió para las recetas "A definir" volver a lo que ya anduvo (hummus,
+    desayunos, papa) y se le recordó a Tomás que la receta propia del 16/12 es la última
+    de diciembre para comparar.
+  - Planilla al 14/12: 17 filas en Publicado y 9 archivos FINAL. El 9/12 dice "Receta
+    propia: palta rellena", pero salió el hummus de otra cuenta (FINAL "receta hummus
+    palta"): para el balance del 4/1, todavía no hubo ninguna receta propia. Sin pasar a
+    Publicado: el post del 3/12, la receta del 12/12 (Listo para subir) y la nota y la
+    historia del 13/12. La nota del 13/12 salió en la web; la siguiente es la del 27/12.
 - [x] **Calendario de diciembre 2026 a febrero 2027** (pedido y hecho el 5/11/2026;
   versiones 4 y 5 el 7/11/2026; la 5 está más abajo, en su propio punto).
   - Planilla "Calendario de contenidos PdP — dic 2026 a feb 2027" (desde el 13/11 en REDES >
