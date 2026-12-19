@@ -1,13 +1,25 @@
 import { Hono } from 'hono'
 import { blogDetailHTML, blogNotFoundHTML } from '../templates/blog-detail'
 import { blogListHTML } from '../templates/blog-list'
-import { getArticlePage, type NotionEnv } from '../lib/notion'
+import { getArticlePage, getPublishedArticles, type NotionEnv } from '../lib/notion'
 import { cachedResponse } from '../lib/edge'
 
 export const blogPage = new Hono<{ Bindings: NotionEnv }>()
 
-// Listado /blog (las notas se cargan desde /api/blog en el navegador)
-blogPage.get('/', (c) => c.html(blogListHTML()))
+// Listado /blog, con las tarjetas de las notas escritas en el HTML (links que Google
+// sigue sin correr JavaScript). Se guarda 5 minutos en Cloudflare, igual que /api/blog.
+// - Al publicar (build, sin claves de Notion) sale la versión que arma la lista en el
+//   navegador: es la copia fija blog.html. Cloudflare la sirve si el Worker no está
+//   disponible (proyecto con "fail open"; ver vite.config.ts).
+// - Si Notion falla, se manda esa misma versión y no se guarda copia.
+blogPage.get('/', (c) => cachedResponse(c, async () => {
+  if (!c.env?.NOTION_TOKEN) return c.html(blogListHTML(), 200, { 'Cache-Control': 'no-store' })
+  try {
+    return c.html(blogListHTML(await getPublishedArticles(c.env)))
+  } catch (_) {
+    return c.html(blogListHTML(), 200, { 'Cache-Control': 'no-store' })
+  }
+}))
 
 // Nota individual /blog/:slug
 // - Se guarda 5 minutos en Cloudflare (ver src/lib/edge.ts).

@@ -5,7 +5,7 @@ armada la web, qué hacía Genspark, la configuración literal del workflow de c
 y el plan de migración. **No contiene claves ni contraseñas.** Las claves se cargan
 como variables de entorno en Cloudflare y en el entorno de Claude Code.
 
-Relevamiento: 23 de septiembre de 2026. Última actualización: 21 de noviembre de 2026.
+Relevamiento: 23 de septiembre de 2026. Última actualización: 19 de diciembre de 2026.
 
 ---
 
@@ -801,6 +801,21 @@ nadie.
     "redirección" es `http://` → `https://` (normal). Las notas con dirección limpia
     aparecían rastreadas el 24/11 pero todavía sin indexar: normal tras el cambio de
     direcciones del 21/11; se verificó que dan 200, canonical propio y sin `noindex`.
+  - 19/12/2026: Search Console, segundo reporte de páginas sin indexar (12). Revisado:
+    las 5 "con redirección" son las direcciones viejas con tildes, la del ID de página
+    y `http://` (todas 301 a la dirección limpia: correcto, no se tocan). Los 4 "404"
+    son los mismos del 29/11, rastreados antes del `robots.txt` nuevo: se caen solos.
+    `/api/blog?t=` (del JavaScript viejo) figuraba como "rastreada sin indexar".
+    Cambios: **todo `/api/*` responde con `X-Robots-Tag: noindex`** (Google lo puede
+    leer pero no lo muestra), y **`/blog` lo atiende el Worker** con las tarjetas de las
+    notas escritas en el HTML (links que Google sigue sin JavaScript; antes la lista se
+    armaba solo en el navegador). Mismo gasto de pedidos que antes (reemplaza al pedido
+    a `/api/blog`), copia de 5 minutos en caché, y si el Worker no está disponible
+    Cloudflare sirve `blog.html` (fail open), que arma la lista en el navegador como
+    antes. Notas por las que pedir indexación a mano: `la-palta-que-nadie-cultivo-a-proposito`
+    (descubierta, nunca rastreada) y `lo-que-la-comunidad-tira-al-agua-puede-salvar-el-agua`
+    (rastreada el 13/11, antes de los arreglos del 21/11). La primera tiene en Notion un
+    Excerpt que empieza a mitad de frase ("produjeron algo que…").
   - Estado al 23/11/2026: hechos los 12 arreglos de Prioridad 1 y casi toda la
     Prioridad 2. Quedan (dependen de Tomás): testimonios en texto, pedido mínimo,
     reemplazar la FAQ por las 15 del Gran Manual Interno si quiere, video horizontal,
