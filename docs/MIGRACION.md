@@ -814,8 +814,11 @@ nadie.
     Cloudflare sirve `blog.html` (fail open), que arma la lista en el navegador como
     antes. Notas por las que pedir indexación a mano: `la-palta-que-nadie-cultivo-a-proposito`
     (descubierta, nunca rastreada) y `lo-que-la-comunidad-tira-al-agua-puede-salvar-el-agua`
-    (rastreada el 13/11, antes de los arreglos del 21/11). La primera tiene en Notion un
-    Excerpt que empieza a mitad de frase ("produjeron algo que…").
+    (rastreada el 13/11, antes de los arreglos del 21/11). **Publicado el 19/12/2026** con
+    OK de Tomás (PR #6) y verificado en puestodepalta.com: `/blog` con las 21 tarjetas
+    en el HTML, `/api/*` con `noindex`, notas y redirecciones iguales. Ese día también se
+    corrigió en Notion, con OK de Tomás, el Excerpt de "La palta que nadie cultivó a
+    propósito", que empezaba a mitad de frase ("produjeron algo que…").
   - Estado al 23/11/2026: hechos los 12 arreglos de Prioridad 1 y casi toda la
     Prioridad 2. Quedan (dependen de Tomás): testimonios en texto, pedido mínimo,
     reemplazar la FAQ por las 15 del Gran Manual Interno si quiere, video horizontal,
