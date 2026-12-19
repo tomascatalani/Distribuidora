@@ -110,6 +110,12 @@ export function yearSpan(): string {
   return `<span class="js-year">${new Date().getUTCFullYear()}</span><script>document.querySelectorAll('.js-year').forEach(function(e){e.textContent=new Date().getFullYear()})</script>`
 }
 
+// ── Fecha en castellano ("13 de diciembre de 2026") ─────────────────────────
+export function formatDateAR(fecha: string | null): string {
+  if (!fecha) return ''
+  return new Date(String(fecha).slice(0, 10) + 'T12:00:00Z').toLocaleDateString('es-AR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
+}
+
 // ── Texto seguro dentro del HTML ────────────────────────────────────────────
 export function esc(s: string): string {
   return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')

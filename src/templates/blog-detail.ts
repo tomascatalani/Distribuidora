@@ -1,10 +1,5 @@
-import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, OG_IMAGE, SITE_URL, socialIcons, METRICOOL_TRACKER, WA_MSG, waLink, whatsappFloat, WHATSAPP_ICON, FONTS_HEAD, yearSpan, esc, cld, IMG_HERO, IMG_SHARE } from '../lib/site'
+import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, OG_IMAGE, SITE_URL, socialIcons, METRICOOL_TRACKER, WA_MSG, waLink, whatsappFloat, WHATSAPP_ICON, FONTS_HEAD, yearSpan, esc, cld, IMG_HERO, IMG_SHARE, formatDateAR } from '../lib/site'
 import type { ArticlePage } from '../lib/notion'
-
-function formatDateAR(fecha: string | null): string {
-  if (!fecha) return ''
-  return new Date(String(fecha).slice(0, 10) + 'T12:00:00Z').toLocaleDateString('es-AR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
-}
 
 export function blogDetailHTML(article: ArticlePage): string {
   const { fecha, imageUrl, htmlContent, slug, related } = article

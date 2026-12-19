@@ -26,15 +26,23 @@ type Bindings = {
 
 const app = new Hono<{ Bindings: Bindings }>()
 
-// El Worker solo atiende /api/* y las notas /blog/:slug (ver dist/_routes.json en
-// vite.config.ts). El inicio (/), el listado (/blog), la página 404 y los archivos
-// estáticos los sirve Cloudflare Pages como archivos fijos, que no cuentan para el
-// límite diario de pedidos del plan gratuito. Las rutas de páginas de acá abajo
+// El Worker solo atiende /api/*, el listado /blog, las notas /blog/:slug y el sitemap
+// (ver dist/_routes.json en vite.config.ts). El inicio (/), la página 404 y los
+// archivos estáticos los sirve Cloudflare Pages como archivos fijos, que no cuentan
+// para el límite diario de pedidos del plan gratuito. Las rutas de páginas de acá abajo
 // siguen existiendo: el build las usa para generar esos archivos, y sirven en `npm run dev`.
 // Solo la lista de notas se puede leer desde otros sitios. Los formularios
 // (/api/subscribe, /api/contact) aceptan envíos solo desde la propia web.
 app.use('/api/blog', cors())
 app.use('/api/blog/*', cors())
+
+// Todo lo de /api/* son datos (JSON) o formularios, no páginas. Google lo puede leer
+// (el inicio usa /api/blog para mostrar las notas), pero con este aviso no lo pone en
+// los resultados ni lo lista en Search Console como "página sin indexar".
+app.use('/api/*', async (c, next) => {
+  await next()
+  c.header('X-Robots-Tag', 'noindex')
+})
 
 // ── Protección con secreto para el cron y el envío manual ────────────────────
 
