@@ -1,6 +1,38 @@
-import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, OG_IMAGE, SITE_URL, socialIcons, METRICOOL_TRACKER, WA_MSG, whatsappFloat, FONTS_HEAD, yearSpan } from '../lib/site'
+import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, OG_IMAGE, SITE_URL, socialIcons, METRICOOL_TRACKER, WA_MSG, whatsappFloat, FONTS_HEAD, yearSpan, esc, formatDateAR } from '../lib/site'
+import type { Article } from '../lib/notion'
 
-export function blogListHTML(): string {
+// Tarjeta de una nota. Es el mismo HTML que arma el script de la página (más abajo),
+// así se ve igual si la lista viene escrita desde el Worker o la arma el navegador.
+function cardHTML(a: Article, i: number): string {
+  const img = a.thumbUrl || a.imageUrl
+  return `<a class="blog-card" href="/blog/${encodeURIComponent(a.slug)}">` +
+    (img
+      ? `<img class="blog-card-image" src="${esc(img)}" alt="" ${i < 3 ? 'fetchpriority="high"' : 'loading="lazy"'} width="800" height="450">`
+      : '<div class="blog-card-image-placeholder"><span aria-hidden="true">🥑</span></div>') +
+    '<div class="blog-card-body">' +
+      (a.fecha ? `<div class="blog-card-date">${formatDateAR(a.fecha)}</div>` : '') +
+      `<h2 class="blog-card-title">${esc(a.title)}</h2>` +
+      (a.excerpt ? `<p class="blog-card-excerpt">${esc(a.excerpt)}</p>` : '') +
+      '<span class="blog-card-link">Leer más</span>' +
+    '</div></a>'
+}
+
+const EMPTY_BLOG = '<div class="blog-empty"><span class="blog-empty-icon" aria-hidden="true">🥑</span><h2>Próximamente, notas del mundo paltero.</h2></div>'
+
+// Listado /blog.
+// - Con `articles` (lo atiende el Worker con las notas de Notion): las tarjetas van
+//   escritas en el HTML, con links comunes. Google las ve sin tener que correr
+//   JavaScript, y la página no muestra "Cargando notas…".
+// - Sin `articles` (la copia fija blog.html que se genera al publicar, la que se
+//   sirve si el Worker no está disponible): el navegador pide /api/blog y arma la lista.
+export function blogListHTML(articles?: Article[]): string {
+  const grid = articles
+    ? `<div class="blog-grid" id="blog-grid" data-ssr="1">
+      ${articles.length ? articles.map(cardHTML).join('\n      ') : EMPTY_BLOG}
+    </div>`
+    : `<div class="blog-grid" id="blog-grid">
+      <div class="blog-loading">Cargando notas…<noscript><br>Para ver las notas hace falta JavaScript.</noscript></div>
+    </div>`
   return `<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -283,9 +315,7 @@ export function blogListHTML(): string {
   </div>
 
   <main class="blog-list-body">
-    <div class="blog-grid" id="blog-grid">
-      <div class="blog-loading">Cargando notas…<noscript><br>Para ver las notas hace falta JavaScript.</noscript></div>
-    </div>
+    ${grid}
   </main>
 
   <footer class="footer-mini">
@@ -318,7 +348,7 @@ export function blogListHTML(): string {
       return d.toLocaleDateString('es-AR', { year: 'numeric', month: 'long', day: 'numeric' })
     }
     function emptyBlog(grid) {
-      grid.innerHTML = '<div class="blog-empty"><span class="blog-empty-icon" aria-hidden="true">🥑</span><h2>Próximamente, notas del mundo paltero.</h2></div>'
+      grid.innerHTML = '${EMPTY_BLOG}'
     }
 
     async function loadBlog() {
@@ -346,7 +376,8 @@ export function blogListHTML(): string {
       }
     }
 
-    loadBlog()
+    // Si las notas ya vinieron escritas en la página, no hace falta pedirlas.
+    if (!document.getElementById('blog-grid').hasAttribute('data-ssr')) loadBlog()
 
     // Mini-sub form — blog page
     var pageLoadedAt = Date.now();

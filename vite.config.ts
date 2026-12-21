@@ -11,16 +11,21 @@ import { pathToFileURL } from 'url'
 // El plan gratuito de Workers permite 100.000 pedidos por día a la parte dinámica.
 // Si se pasan (por ejemplo, un bot que prueba miles de direcciones), Cloudflare deja
 // de correr el Worker hasta las 00:00 UTC y solo sirve archivos fijos. Por eso:
-//   - El Worker atiende solo lo que necesita Notion o las claves: /api/*, /blog/:slug
-//     y /sitemap.xml.
+//   - El Worker atiende solo lo que necesita Notion o las claves: /api/*, /blog,
+//     /blog/:slug y /sitemap.xml.
 //   - El inicio, el listado del blog y la página 404 se generan acá como archivos
-//     fijos (index.html, blog.html, 404.html). No gastan pedidos y se ven siempre.
+//     fijos (index.html, blog.html, 404.html). El inicio y la 404 no gastan pedidos.
+//   - /blog lo atiende el Worker para escribir los links a las notas en el HTML
+//     (así Google los ve sin JavaScript). Cuesta lo mismo que antes: ese pedido
+//     reemplaza al de /api/blog que hacía la página. Si el Worker no está disponible,
+//     el proyecto tiene "fail open" y Cloudflare sirve blog.html, que arma la lista
+//     en el navegador.
 //   - Cualquier dirección inventada cae en 404.html, también sin gastar pedidos.
-// Ver docs/MIGRACION.md, sección 6 (incidente del 02/11/2026).
+// Ver docs/MIGRACION.md, sección 6 (incidente del 02/11/2026 y cambio del 19/12/2026).
 const WORKER_ROUTES = {
   version: 1,
-  include: ['/api/*', '/blog/*', '/sitemap.xml'],
-  exclude: ['/blog']
+  include: ['/api/*', '/blog', '/blog/*', '/sitemap.xml'],
+  exclude: [] as string[]
 }
 
 // Páginas que se generan como archivos fijos: [dirección, archivo, código esperado]
@@ -52,7 +57,7 @@ function staticFilesPlugin() {
     async closeBundle() {
       const routesPath = resolve(__dirname, 'dist/_routes.json')
       writeFileSync(routesPath, JSON.stringify(WORKER_ROUTES))
-      console.log('✓ _routes.json: el Worker atiende solo /api/*, /blog/:slug y /sitemap.xml')
+      console.log('✓ _routes.json: el Worker atiende solo /api/*, /blog, /blog/:slug y /sitemap.xml')
 
       await prerenderPages()
 
