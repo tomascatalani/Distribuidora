@@ -18,9 +18,9 @@ const FAQ_GASTRO: Array<[string, string]> = [
   ['¿Qué palta trabajan?', 'Palta Hass, siempre: nunca deja de haber. A veces aparece otra variedad a buen precio; en ese caso te la ofrecemos aparte, como oferta, y te lo aclaramos en el momento del pedido.'],
   ['¿Cómo elijo el punto de maduración?', 'Nos decís para cuándo la necesitás (para usar hoy, en un par de días o para el fin de semana) y preparamos el pedido para que llegue en ese punto.'],
   ['¿Qué días entregan?', 'De lunes a sábado, feriados incluidos. No entregamos los domingos, el 25 de diciembre ni el 1 de enero.'],
-  ['¿A qué zonas llegan?', 'Zona norte, Capital Federal, zona sur y parte de zona oeste, siempre dentro de Buenos Aires. Si tenés dudas con tu dirección, escribinos por WhatsApp y te confirmamos qué día llegamos.'],
+  ['¿A qué zonas llegan?', 'Zona norte, Capital Federal, zona sur y parte de zona oeste, siempre dentro de Buenos Aires. Si tenés dudas con tu dirección, escribinos por WhatsApp y te decimos si llegamos.'],
   ['¿De dónde vienen las paltas?', 'En temporada, de producción nacional. Fuera de temporada trabajamos palta chilena, peruana y brasilera, de zonas con el clima justo para una buena palta.'],
-  ['¿Cómo hago el primer pedido?', `Por WhatsApp al ${WHATSAPP_DISPLAY}. Contanos qué negocio tenés, cuántos kilos necesitás, para cuándo y en qué zona estás, y te confirmamos el día de entrega.`],
+  ['¿Cómo hago el primer pedido?', `Por WhatsApp al ${WHATSAPP_DISPLAY}. Contanos qué negocio tenés, cuántos kilos necesitás, para cuándo y en qué zona estás. Entregamos todos los días menos los domingos.`],
 ]
 
 export function gastronomiaHTML(): string {
@@ -317,7 +317,7 @@ export function gastronomiaHTML(): string {
           </li>
           <li class="paso">
             <h3>Te las llevamos</h3>
-            <p>De lunes a sábado. Te confirmamos el día de entrega al tomar el pedido.</p>
+            <p>Todos los días menos los domingos, feriados incluidos.</p>
           </li>
         </ol>
       </div>
