@@ -5,7 +5,7 @@ armada la web, qué hacía Genspark, la configuración literal del workflow de c
 y el plan de migración. **No contiene claves ni contraseñas.** Las claves se cargan
 como variables de entorno en Cloudflare y en el entorno de Claude Code.
 
-Relevamiento: 23 de septiembre de 2026. Última actualización: 19 de diciembre de 2026.
+Relevamiento: 23 de septiembre de 2026. Última actualización: 22 de diciembre de 2026.
 
 ---
 
@@ -819,6 +819,14 @@ nadie.
     en el HTML, `/api/*` con `noindex`, notas y redirecciones iguales. Ese día también se
     corrigió en Notion, con OK de Tomás, el Excerpt de "La palta que nadie cultivó a
     propósito", que empezaba a mitad de frase ("produjeron algo que…").
+  - 22/12/2026: Search Console avisó que falló la validación de "Rastreada: actualmente
+    sin indexar": Google leyó las 2 notas el 19/12 y decidió no indexarlas todavía
+    (decisión de Google, no error del sitio; no volver a validar ni a pedirlas). Plan para
+    Tomás en Claude Docs: https://claude.ai/artifact/XLCU1CtfZFbYPPnxxcUDUS. Publicado
+    con su OK (PR #8): "Más notas" muestra las 3 vecinas por fecha (`nearbyArticles` en
+    `src/lib/notion.ts`; antes las 3 más nuevas recibían 21 links internos y el resto
+    uno solo, ahora casi todas 4) y el título de cada nota termina en " | Puesto de
+    Palta". Revisiones del plan: 5/1 y 19/1/2027.
   - Estado al 23/11/2026: hechos los 12 arreglos de Prioridad 1 y casi toda la
     Prioridad 2. Quedan (dependen de Tomás): testimonios en texto, pedido mínimo,
     reemplazar la FAQ por las 15 del Gran Manual Interno si quiere, video horizontal,
