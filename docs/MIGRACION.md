@@ -827,14 +827,26 @@ nadie.
     `src/lib/notion.ts`; antes las 3 más nuevas recibían 21 links internos y el resto
     uno solo, ahora casi todas 4) y el título de cada nota termina en " | Puesto de
     Palta". Revisiones del plan: 5/1 y 19/1/2027.
+  - 22/12/2026 (tarde): **página nueva `/paltas-para-gastronomia`** publicada con OK de
+    Tomás (PR #10), para búsquedas tipo "proveedor de paltas para restaurantes". Datos
+    que dio Tomás: pedido mínimo de 5 kilos; siempre hay palta Hass, y si aparece otra
+    variedad se ofrece aparte como oferta y se aclara en el momento. Archivo fijo al
+    publicar (PRERENDER en `vite.config.ts`), en el sitemap, con datos estructurados
+    `Service` y `FAQPage`. Los logos de clientes ahora salen de `CLIENT_LOGOS` en
+    `src/lib/site.ts` (inicio y gastronomía usan la misma lista: un logo nuevo se agrega
+    ahí una sola vez). Link desde "Cómo trabajamos" y el pie del inicio. Ese día también
+    se conectó el Perfil de Empresa de Google a Metricool: cada nota nueva del blog sale
+    como novedad en el perfil (tarea diaria "Perfil de Google: nota nueva", 10:31; lista
+    de notas ya avisadas en los archivos del proyecto, `web/perfil-google-novedades.txt`).
   - Estado al 23/11/2026: hechos los 12 arreglos de Prioridad 1 y casi toda la
     Prioridad 2. Quedan (dependen de Tomás): testimonios en texto, pedido mínimo,
     reemplazar la FAQ por las 15 del Gran Manual Interno si quiere, video horizontal,
-    Opcional: página para gastronomía, borrar el
+    página para gastronomía (hecha el 22/12), borrar el
     proyecto viejo `puesto-de-palta` (con OK de Tomás). **No activar Bot Fight Mode**:
     en el plan gratis no se puede exceptuar `/api/cron` y podría bloquear a cron-job.org
     (los avisos de notas nuevas).
-  - Pendiente de Tomás: zonas de entrega y pedido mínimo (para la FAQ), qué frases de
+  - Pendiente de Tomás: zonas de entrega (para la FAQ; pedido mínimo para gastronomía:
+    5 kilos, dato del 22/12), qué frases de
     clientes usar como testimonios en texto, un video horizontal para la compu, Perfil de
     Empresa de Google (zona de servicio, sin dirección).
 
