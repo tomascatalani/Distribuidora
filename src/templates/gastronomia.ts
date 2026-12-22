@@ -191,7 +191,7 @@ export function gastronomiaHTML(): string {
     .footer-mini-logo { font-family: 'Libre Baskerville', serif; font-size: 16px; color: #faf8f4; }
     .footer-mini-logo span { color: #6fa37d; }
     .footer-mini-logo img { display: inline-block; vertical-align: middle; width: 36px; height: 36px; object-fit: contain; margin-right: 8px; }
-    .footer-mini-ig { display: flex; align-items: center; gap: 8px; font-size: 12px; letter-spacing: 1px; color: rgba(250,248,244,0.7); transition: color 0.2s; }
+    .footer-mini-ig { white-space: nowrap; display: flex; align-items: center; gap: 8px; font-size: 12px; letter-spacing: 1px; color: rgba(250,248,244,0.7); transition: color 0.2s; }
     .footer-mini-ig:hover { color: #faf8f4; }
     .footer-mini-ig svg { width: 16px; height: 16px; fill: currentColor; }
     .footer-mini-social { display: flex; align-items: center; gap: 24px; }
@@ -268,7 +268,7 @@ export function gastronomiaHTML(): string {
           </li>
           <li class="ventaja">
             <h3>Entregas de lunes a sábado</h3>
-            <p>Feriados incluidos. Con trato directo y sin intermediarios: hablás siempre con nosotros.</p>
+            <p>Feriados incluidos. Solo no entregamos los domingos, el 25 de diciembre y el 1 de enero.</p>
           </li>
         </ul>
       </div>
