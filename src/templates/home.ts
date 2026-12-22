@@ -6,9 +6,9 @@ import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, O
 // confirmadas el 23/11/2026; el pedido mínimo todavía no está definido.
 const FAQ: Array<[string, string]> = [
   ['¿Venden a particulares o solo a negocios?', 'A los dos. Trabajamos con restaurantes, cafés, franquicias y verdulerías, y también con particulares que quieren paltas buenas en su casa.'],
-  ['¿Cómo hago un pedido?', `Por WhatsApp al ${WHATSAPP_DISPLAY}. Contanos cuántas paltas necesitás, para cuándo y en qué zona estás, y te confirmamos el día de entrega.`],
+  ['¿Cómo hago un pedido?', `Por WhatsApp al ${WHATSAPP_DISPLAY}. Contanos cuántas paltas necesitás, para cuándo y en qué zona estás. Entregamos todos los días menos los domingos.`],
   ['¿Qué días entregan?', 'De lunes a sábado, feriados incluidos. No entregamos los domingos, el 25 de diciembre ni el 1 de enero.'],
-  ['¿A qué zonas llegan?', 'Entregamos en zona norte, Capital Federal, zona sur y parte de zona oeste, siempre dentro de Buenos Aires. Estamos en Acassuso. Si tenés dudas con tu dirección, escribinos por WhatsApp y te confirmamos qué día llegamos.'],
+  ['¿A qué zonas llegan?', 'Entregamos en zona norte, Capital Federal, zona sur y parte de zona oeste, siempre dentro de Buenos Aires. Estamos en Acassuso. Si tenés dudas con tu dirección, escribinos por WhatsApp y te decimos si llegamos.'],
   ['¿Cómo eligen el punto de maduración?', 'Nos decís para cuándo las necesitás (para usar hoy, en un par de días o para el fin de semana) y preparamos el pedido para que llegue en ese punto.'],
   ['¿De dónde vienen las paltas?', 'En temporada, de producción nacional. Fuera de temporada trabajamos palta chilena, peruana y brasilera, de zonas con el clima justo para una buena palta.'],
 ]
