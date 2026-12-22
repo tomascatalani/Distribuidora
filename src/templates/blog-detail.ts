@@ -34,7 +34,7 @@ export function blogDetailHTML(article: ArticlePage): string {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${title} — Blog Paltero | Puesto de Palta</title>
+  <title>${title} | Puesto de Palta</title>
   <meta name="description" content="${description}">
   <link rel="canonical" href="${url}">
   <meta property="og:title" content="${title}">

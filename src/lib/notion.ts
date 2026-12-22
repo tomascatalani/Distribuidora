@@ -359,13 +359,27 @@ export async function getArticlePage(env: NotionEnv, requested: string): Promise
   const blocks = await fetchBlocks(env, article.id)
   const firstParagraph = extractExcerpt(blocks)
   if (!article.excerpt) article.excerpt = firstParagraph
-  const related = all.filter((_, i) => i !== idx).slice(0, 3)
+  const related = nearbyArticles(all, idx)
   return {
     ...article,
     htmlContent: blocksToHTML(blocks),
     description: metaDescription(article.excerpt, firstParagraph),
     related,
   }
+}
+
+// "Más notas" al final de cada nota: las 3 más cercanas en fecha (la anterior, la
+// siguiente, y una más). Antes eran siempre las 3 más nuevas, y las demás notas
+// quedaban con un solo link interno (el del listado), que para Google es poca
+// importancia. Así cada nota recibe links desde sus vecinas. `all` viene ordenada
+// de la más nueva a la más vieja.
+export function nearbyArticles<T>(all: T[], idx: number, n = 3): T[] {
+  const picked: number[] = []
+  for (let d = 1; picked.length < n && (idx - d >= 0 || idx + d < all.length); d++) {
+    if (idx + d < all.length) picked.push(idx + d)                 // una más vieja
+    if (picked.length < n && idx - d >= 0) picked.push(idx - d)    // una más nueva
+  }
+  return picked.sort((a, b) => a - b).map(i => all[i])
 }
 
 export async function getArticleBySlug(env: NotionEnv, slug: string): Promise<ArticlePage | null> {
