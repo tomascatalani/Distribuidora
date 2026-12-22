@@ -7,7 +7,7 @@ import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, O
 const FAQ: Array<[string, string]> = [
   ['¿Venden a particulares o solo a negocios?', 'A los dos. Trabajamos con restaurantes, cafés, franquicias y verdulerías, y también con particulares que quieren paltas buenas en su casa.'],
   ['¿Cómo hago un pedido?', `Por WhatsApp al ${WHATSAPP_DISPLAY}. Contanos cuántas paltas necesitás, para cuándo y en qué zona estás. Entregamos todos los días menos los domingos.`],
-  ['¿Qué días entregan?', 'De lunes a sábado, feriados incluidos. No entregamos los domingos, el 25 de diciembre ni el 1 de enero.'],
+  ['¿Qué días entregan?', 'De lunes a sábado, feriados incluidos. Los domingos no entregamos.'],
   ['¿A qué zonas llegan?', 'Entregamos en zona norte, Capital Federal, zona sur y parte de zona oeste, siempre dentro de Buenos Aires. Estamos en Acassuso. Si tenés dudas con tu dirección, escribinos por WhatsApp y te decimos si llegamos.'],
   ['¿Cómo eligen el punto de maduración?', 'Nos decís para cuándo las necesitás (para usar hoy, en un par de días o para el fin de semana) y preparamos el pedido para que llegue en ese punto.'],
   ['¿De dónde vienen las paltas?', 'En temporada, de producción nacional. Fuera de temporada trabajamos palta chilena, peruana y brasilera, de zonas con el clima justo para una buena palta.'],
@@ -1633,7 +1633,7 @@ export function homeHTML(): string {
       </ol>
       <div class="datos">
         <div class="dato"><strong>Para quién</strong><span>Gastronomía, verdulerías y particulares</span></div>
-        <div class="dato"><strong>Entregas</strong><span>Lunes a sábado. No los domingos, ni el 25/12 ni el 1/1</span></div>
+        <div class="dato"><strong>Entregas</strong><span>Lunes a sábado, feriados incluidos</span></div>
         <div class="dato"><strong>Origen</strong><span>Nacional en temporada; chilena, peruana y brasilera fuera de ella</span></div>
         <div class="dato"><strong>Zonas</strong><span>Zona norte, Capital, zona sur y parte de zona oeste</span></div>
       </div>

@@ -17,7 +17,7 @@ const FAQ_GASTRO: Array<[string, string]> = [
   ['¿Cuál es el pedido mínimo?', '5 kilos por pedido.'],
   ['¿Qué palta trabajan?', 'Palta Hass, siempre: nunca deja de haber. A veces aparece otra variedad a buen precio; en ese caso te la ofrecemos aparte, como oferta, y te lo aclaramos en el momento del pedido.'],
   ['¿Cómo elijo el punto de maduración?', 'Nos decís para cuándo la necesitás (para usar hoy, en un par de días o para el fin de semana) y preparamos el pedido para que llegue en ese punto.'],
-  ['¿Qué días entregan?', 'De lunes a sábado, feriados incluidos. No entregamos los domingos, el 25 de diciembre ni el 1 de enero.'],
+  ['¿Qué días entregan?', 'De lunes a sábado, feriados incluidos. Los domingos no entregamos.'],
   ['¿A qué zonas llegan?', 'Zona norte, Capital Federal, zona sur y parte de zona oeste, siempre dentro de Buenos Aires. Si tenés dudas con tu dirección, escribinos por WhatsApp y te decimos si llegamos.'],
   ['¿De dónde vienen las paltas?', 'En temporada, de producción nacional. Fuera de temporada trabajamos palta chilena, peruana y brasilera, de zonas con el clima justo para una buena palta.'],
   ['¿Cómo hago el primer pedido?', `Por WhatsApp al ${WHATSAPP_DISPLAY}. Contanos qué negocio tenés, cuántos kilos necesitás, para cuándo y en qué zona estás. Entregamos todos los días menos los domingos.`],
@@ -268,7 +268,7 @@ export function gastronomiaHTML(): string {
           </li>
           <li class="ventaja">
             <h3>Entregas de lunes a sábado</h3>
-            <p>Feriados incluidos. Solo no entregamos los domingos, el 25 de diciembre y el 1 de enero.</p>
+            <p>Feriados incluidos. Los domingos no entregamos.</p>
           </li>
         </ul>
       </div>
