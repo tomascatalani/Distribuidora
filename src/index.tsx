@@ -177,6 +177,7 @@ app.get('/sitemap.xml', (c) => cachedResponse(c, async () => {
   const urls: Array<{ loc: string; lastmod?: string }> = [
     { loc: `${SITE_URL}/` },
     { loc: `${SITE_URL}/blog` },
+    { loc: `${SITE_URL}/paltas-para-gastronomia` },
   ]
   let complete = true
   try {
@@ -185,7 +186,7 @@ app.get('/sitemap.xml', (c) => cachedResponse(c, async () => {
       const a = parseArticle(page)
       urls.push({ loc: `${SITE_URL}/blog/${a.slug}`, lastmod: (a.lastEdited || a.fecha || '').slice(0, 10) || undefined })
     }
-    if (urls.length > 2 && urls[2].lastmod) urls[1].lastmod = urls[2].lastmod
+    if (urls.length > 3 && urls[3].lastmod) urls[1].lastmod = urls[3].lastmod
   } catch (_) {
     // Si Notion falla, el mapa sale igual con el inicio y el blog, pero no se guarda.
     complete = false

@@ -44,6 +44,7 @@ export const WA_MSG = {
   negocio: 'Hola! Vengo de la web. Tengo un negocio y quiero info para hacer pedidos de palta.',
   casa: 'Hola! Vengo de la web. Quiero pedir paltas para mi casa.',
   blog: 'Hola! Vengo del blog de Puesto de Palta y quiero info para hacer un pedido.',
+  gastronomia: 'Hola! Vengo de la web (gastronomía). Tengo un negocio y quiero info para hacer pedidos de palta.',
 }
 
 export function waLink(msg: string = WA_MSG.general): string {
@@ -119,4 +120,34 @@ export function formatDateAR(fecha: string | null): string {
 // ── Texto seguro dentro del HTML ────────────────────────────────────────────
 export function esc(s: string): string {
   return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+}
+
+// ── Logos de clientes ("Confían en nosotros") ───────────────────────────────
+// Se usan en el inicio y en /paltas-para-gastronomia. Archivo en Cloudinary
+// (carpeta puesto-de-palta/logos) y nombre del cliente.
+export const CLIENT_LOGOS: Array<[string, string]> = [
+  ['blu-cafe.png', 'Blu Café de Especialidad'],
+  ['dalone.png', 'Dalone'],
+  ['la-valiente.png', 'La Valiente Panadería'],
+  ['lo-de-facu.png', 'Lo de Facu'],
+  ['pausa-cafe.png', 'Pausa Café'],
+  ['sushiclub.png', 'Sushi Club'],
+  ['sushi-pop.png', 'Sushi Pop'],
+  ['tr3ce-cafe.png', 'TR3CE Café'],
+  ['malagrino.png', 'Malagrino'],
+  ['siba.png', 'Siba'],
+  ['afines.png', 'Afines'],
+  ['amaida.png', 'Amaida'],
+  ['amano.png', 'Amano'],
+  ['gokana.png', 'Gokana'],
+  ['pushi.png', 'Pushi'],
+  ['sombra.png', 'Sombra'],
+  ['soshburger.png', 'Sosh Burger'],
+  ['sushitown.png', 'Sushi Town'],
+]
+
+export function clientLogos(): string {
+  return CLIENT_LOGOS.map(([file, name]) =>
+    `<div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/${file}" alt="${name}" loading="lazy"></div>`
+  ).join('\n        ')
 }

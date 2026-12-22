@@ -1,4 +1,4 @@
-import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, OG_IMAGE, SITE_URL, socialIcons, METRICOOL_TRACKER, WHATSAPP_ICON, WHATSAPP_DISPLAY, WHATSAPP_NUMBER, WA_MSG, waLink, whatsappFloat, FONTS_HEAD, yearSpan, esc } from '../lib/site'
+import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, OG_IMAGE, SITE_URL, socialIcons, METRICOOL_TRACKER, WHATSAPP_ICON, WHATSAPP_DISPLAY, WHATSAPP_NUMBER, WA_MSG, waLink, whatsappFloat, FONTS_HEAD, yearSpan, esc, clientLogos } from '../lib/site'
 
 // Preguntas frecuentes del inicio. Se muestran en la sección "Cómo trabajamos" y
 // también se le pasan a Google como datos estructurados (FAQPage).
@@ -571,6 +571,9 @@ export function homeHTML(): string {
     }
     .dato span { font-size: 15px; color: #333; line-height: 1.6; }
     .como-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 44px; }
+    .como-gastro { margin-top: 22px; font-size: 14px; }
+    .como-gastro a { color: #3d6b4a; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+    .como-gastro a:hover { color: #0a0a0a; }
     .btn-wpp {
       display: inline-flex; align-items: center; gap: 10px;
       background: #4a7c59; color: #faf8f4;
@@ -1638,6 +1641,7 @@ export function homeHTML(): string {
         <a href="${waLink(WA_MSG.negocio)}" target="_blank" rel="noopener" class="btn-wpp">${WHATSAPP_ICON}Tengo un negocio</a>
         <a href="${waLink(WA_MSG.casa)}" target="_blank" rel="noopener" class="btn-wpp alt">${WHATSAPP_ICON}Es para mi casa</a>
       </div>
+      <p class="como-gastro"><a href="/paltas-para-gastronomia">¿Tenés un restaurante, café o barra de sushi? Mirá cómo trabajamos con gastronomía</a></p>
       <div class="faq" id="preguntas">
         <h3>Preguntas frecuentes</h3>
         ${FAQ.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n        ')}
@@ -1652,24 +1656,7 @@ export function homeHTML(): string {
       <h2>Confían en nosotros</h2>
       <p class="confian-subtitle">Restaurantes, hoteles y espacios que eligen calidad sin concesiones.</p>
       <div class="logos-grid">
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/blu-cafe.png" alt="Blu Café de Especialidad" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/dalone.png" alt="Dalone" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/la-valiente.png" alt="La Valiente Panadería" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/lo-de-facu.png" alt="Lo de Facu" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/pausa-cafe.png" alt="Pausa Café" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/sushiclub.png" alt="Sushi Club" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/sushi-pop.png" alt="Sushi Pop" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/tr3ce-cafe.png" alt="TR3CE Café" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/malagrino.png" alt="Malagrino" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/siba.png" alt="Siba" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/afines.png" alt="Afines" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/amaida.png" alt="Amaida" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/amano.png" alt="Amano" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/gokana.png" alt="Gokana" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/pushi.png" alt="Pushi" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/sombra.png" alt="Sombra" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/soshburger.png" alt="Sosh Burger" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/sushitown.png" alt="Sushi Town" loading="lazy"></div>
+        ${clientLogos()}
       </div>
       <p style="text-align:center; margin-top:28px; color:rgba(250,248,244,0.65); font-size:13px; letter-spacing:1.5px; text-transform:uppercase;">Y varios más&hellip;&nbsp; :)</p>
     </div>
@@ -1989,6 +1976,7 @@ export function homeHTML(): string {
           <a href="#quienes-somos">Quiénes Somos</a>
           <a href="#como-trabajamos">Cómo trabajamos</a>
           <a href="#preguntas">Preguntas frecuentes</a>
+          <a href="/paltas-para-gastronomia">Gastronomía</a>
           <a href="/blog">Blog</a>
           <a href="#contacto">Contacto</a>
           <a href="#suscripcion">Suscribite</a>
