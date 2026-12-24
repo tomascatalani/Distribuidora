@@ -829,6 +829,15 @@ nadie.
   - Pendiente de Tomás: zonas de entrega y pedido mínimo (para la FAQ), qué frases de
     clientes usar como testimonios en texto, un video horizontal para la compu, Perfil de
     Empresa de Google (zona de servicio, sin dirección).
+- **24/12/2026: nota nueva con `/nota-semanal`**, pedida por Tomás sin tema ni fecha
+  (no quiere que se le propongan temas: se corre el flujo entero y se le cuenta al
+  final). "Dos mil plantines en tierra de naranjas", sobre el Plan Palta de Corrientes
+  (fuente: El Litoral, 27/10/2026), 488 palabras, portada al primer intento. Borrador en
+  Notion con Publicar destildado y Fecha 7/2/2027, el próximo domingo sin nota en el
+  calendario de redes (el campo `fecha` de `articulo.json` la fija; sin él, el script
+  pone la fecha del día). Mail de aviso enviado. Descartados: la palta de Pataz en Perú
+  (las dos notas que lo cuentan no se pudieron abrir) y Misiones (nota de julio, más de
+  90 días).
 
 ### Pendiente, en orden
 
