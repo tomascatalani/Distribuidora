@@ -421,8 +421,9 @@ Creado el 5/11/2026. Actualizar la sección 4 en cada sesión de redes.
     el 16/12 (si no, van de otras cuentas); grabar el Reel del 23/12 (entre el 21 y el
     23/12) y las tomas del sushi (antes del 22/1).
   - Las notas del 10/1 y el 24/1 ya tienen sus guiones, carruseles e historias (lote de
-    enero y febrero, más abajo). Las del 7/2 y el 21/2 se escriben en enero, con
-    noticias frescas (ver "Tareas programadas").
+    enero y febrero, más abajo). La del 7/2 se escribió el 24/12, a pedido de Tomás
+    ("Dos mil plantines en tierra de naranjas"), y sus piezas se arman en enero. La del
+    21/2 se escribe en enero, con noticias frescas (ver "Tareas programadas").
 - [x] **Lote de diciembre 2026 armado** (OK de Tomás el 6/11/2026, hecho el mismo día).
   - 15 borradores en Metricool (9 posts a Instagram y Facebook, 6 historias solo a
     Instagram), todos con `draft: true` y `autoPublish: false`: no salen solos. Tomás
@@ -779,7 +780,8 @@ Creado el 5/11/2026. Actualizar la sección 4 en cada sesión de redes.
 - [x] **Tareas programadas** de redes (todas vuelven a este hilo): revisión semanal de la
   competencia (lunes 8:53); medir el carrusel del 5/11 (9/11, 8:45, hecho); balance de
   diciembre (4/1/2027, 10:17: carruseles contra 450, recetas propias contra las de otras
-  cuentas, prueba de letras); escribir la nota del 7/2 y sus piezas (19/1/2027, 10:17);
+  cuentas, prueba de letras); armar las piezas de la nota del 7/2, ya escrita el 24/12
+  (19/1/2027, 10:17; si Tomás le cambió la fecha en Notion, escribe otra para el 7/2);
   escribir la nota del 21/2 y sus piezas (2/2/2027, 10:17). Horas de Buenos Aires.
 - [x] **Preguntas de Pipi** (25/11/2026, por Tomás): nueve dudas sobre los textos, los
   cambios de los lunes, las carpetas, Metricool, el FINAL, la columna "Qué cambió (7/11)",

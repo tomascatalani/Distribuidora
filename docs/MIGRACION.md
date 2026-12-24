@@ -857,7 +857,9 @@ nadie.
   calendario de redes (el campo `fecha` de `articulo.json` la fija; sin él, el script
   pone la fecha del día). Mail de aviso enviado. Descartados: la palta de Pataz en Perú
   (las dos notas que lo cuentan no se pudieron abrir) y Misiones (nota de julio, más de
-  90 días).
+  90 días). La tarea programada del 19/1 quedó en armar solo sus piezas (historia,
+  guion del 8/2 y carrusel del 9/2); si ese día la nota ya no tiene Fecha 7/2, escribe
+  otra para el 7/2.
 
 ### Pendiente, en orden
 
