@@ -860,6 +860,14 @@ nadie.
   90 días). La tarea programada del 19/1 quedó en armar solo sus piezas (historia,
   guion del 8/2 y carrusel del 9/2); si ese día la nota ya no tiene Fecha 7/2, escribe
   otra para el 7/2.
+- **24/12/2026: medición de visitas.** Cloudflare Web Analytics está activo desde el
+  15/3/2026 en la zona `puestodepalta.com`, con instalación automática (Cloudflare agrega
+  el script en el borde, no está en el código) y sin contar visitantes de la Unión
+  Europea. No hubo que cambiar nada. Se consulta con GraphQL
+  `rumPageloadEventsAdaptiveGroups` usando `CF_API_TOKEN` (el `siteTag` sale de
+  `GET /accounts/<cuenta>/rum/site_info/list`). Los números vienen muestreados (de a 10)
+  y hay 26 semanas de historia. Desde el contenedor el script no aparece en el HTML,
+  pero los datos llegan.
 
 ### Pendiente, en orden
 
