@@ -32,6 +32,7 @@ const WORKER_ROUTES = {
 const PRERENDER: Array<[string, string, number]> = [
   ['/', 'index.html', 200],
   ['/blog', 'blog.html', 200],
+  ['/paltas-para-gastronomia', 'paltas-para-gastronomia.html', 200],
   ['/__pagina-que-no-existe__', '404.html', 404]
 ]
 

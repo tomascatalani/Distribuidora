@@ -1,4 +1,4 @@
-import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, OG_IMAGE, SITE_URL, socialIcons, METRICOOL_TRACKER, WHATSAPP_ICON, WHATSAPP_DISPLAY, WHATSAPP_NUMBER, WA_MSG, waLink, whatsappFloat, FONTS_HEAD, yearSpan, esc } from '../lib/site'
+import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, OG_IMAGE, SITE_URL, socialIcons, METRICOOL_TRACKER, WHATSAPP_ICON, WHATSAPP_DISPLAY, WHATSAPP_NUMBER, WA_MSG, waLink, whatsappFloat, FONTS_HEAD, yearSpan, esc, clientLogos } from '../lib/site'
 
 // Preguntas frecuentes del inicio. Se muestran en la sección "Cómo trabajamos" y
 // también se le pasan a Google como datos estructurados (FAQPage).
@@ -6,9 +6,9 @@ import { FACEBOOK_ICON, FACEBOOK_URL, INSTAGRAM_ICON, INSTAGRAM_URL, LOGO_URL, O
 // confirmadas el 23/11/2026; el pedido mínimo todavía no está definido.
 const FAQ: Array<[string, string]> = [
   ['¿Venden a particulares o solo a negocios?', 'A los dos. Trabajamos con restaurantes, cafés, franquicias y verdulerías, y también con particulares que quieren paltas buenas en su casa.'],
-  ['¿Cómo hago un pedido?', `Por WhatsApp al ${WHATSAPP_DISPLAY}. Contanos cuántas paltas necesitás, para cuándo y en qué zona estás, y te confirmamos el día de entrega.`],
-  ['¿Qué días entregan?', 'De lunes a sábado, feriados incluidos. No entregamos los domingos, el 25 de diciembre ni el 1 de enero.'],
-  ['¿A qué zonas llegan?', 'Entregamos en zona norte, Capital Federal, zona sur y parte de zona oeste, siempre dentro de Buenos Aires. Estamos en Acassuso. Si tenés dudas con tu dirección, escribinos por WhatsApp y te confirmamos qué día llegamos.'],
+  ['¿Cómo hago un pedido?', `Por WhatsApp al ${WHATSAPP_DISPLAY}. Contanos cuántas paltas necesitás, para cuándo y en qué zona estás. Entregamos todos los días menos los domingos.`],
+  ['¿Qué días entregan?', 'De lunes a sábado, feriados incluidos. Los domingos no entregamos.'],
+  ['¿A qué zonas llegan?', 'Entregamos en zona norte, Capital Federal, zona sur y parte de zona oeste, siempre dentro de Buenos Aires. Estamos en Acassuso. Si tenés dudas con tu dirección, escribinos por WhatsApp y te decimos si llegamos.'],
   ['¿Cómo eligen el punto de maduración?', 'Nos decís para cuándo las necesitás (para usar hoy, en un par de días o para el fin de semana) y preparamos el pedido para que llegue en ese punto.'],
   ['¿De dónde vienen las paltas?', 'En temporada, de producción nacional. Fuera de temporada trabajamos palta chilena, peruana y brasilera, de zonas con el clima justo para una buena palta.'],
 ]
@@ -571,6 +571,9 @@ export function homeHTML(): string {
     }
     .dato span { font-size: 15px; color: #333; line-height: 1.6; }
     .como-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 44px; }
+    .como-gastro { margin-top: 22px; font-size: 14px; }
+    .como-gastro a { color: #3d6b4a; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+    .como-gastro a:hover { color: #0a0a0a; }
     .btn-wpp {
       display: inline-flex; align-items: center; gap: 10px;
       background: #4a7c59; color: #faf8f4;
@@ -1630,7 +1633,7 @@ export function homeHTML(): string {
       </ol>
       <div class="datos">
         <div class="dato"><strong>Para quién</strong><span>Gastronomía, verdulerías y particulares</span></div>
-        <div class="dato"><strong>Entregas</strong><span>Lunes a sábado. No los domingos, ni el 25/12 ni el 1/1</span></div>
+        <div class="dato"><strong>Entregas</strong><span>Lunes a sábado, feriados incluidos</span></div>
         <div class="dato"><strong>Origen</strong><span>Nacional en temporada; chilena, peruana y brasilera fuera de ella</span></div>
         <div class="dato"><strong>Zonas</strong><span>Zona norte, Capital, zona sur y parte de zona oeste</span></div>
       </div>
@@ -1638,6 +1641,7 @@ export function homeHTML(): string {
         <a href="${waLink(WA_MSG.negocio)}" target="_blank" rel="noopener" class="btn-wpp">${WHATSAPP_ICON}Tengo un negocio</a>
         <a href="${waLink(WA_MSG.casa)}" target="_blank" rel="noopener" class="btn-wpp alt">${WHATSAPP_ICON}Es para mi casa</a>
       </div>
+      <p class="como-gastro"><a href="/paltas-para-gastronomia">¿Tenés un restaurante, café o barra de sushi? Mirá cómo trabajamos con gastronomía</a></p>
       <div class="faq" id="preguntas">
         <h3>Preguntas frecuentes</h3>
         ${FAQ.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n        ')}
@@ -1652,24 +1656,7 @@ export function homeHTML(): string {
       <h2>Confían en nosotros</h2>
       <p class="confian-subtitle">Restaurantes, hoteles y espacios que eligen calidad sin concesiones.</p>
       <div class="logos-grid">
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/blu-cafe.png" alt="Blu Café de Especialidad" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/dalone.png" alt="Dalone" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/la-valiente.png" alt="La Valiente Panadería" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/lo-de-facu.png" alt="Lo de Facu" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/pausa-cafe.png" alt="Pausa Café" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/sushiclub.png" alt="Sushi Club" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/sushi-pop.png" alt="Sushi Pop" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/tr3ce-cafe.png" alt="TR3CE Café" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/malagrino.png" alt="Malagrino" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/siba.png" alt="Siba" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/afines.png" alt="Afines" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/amaida.png" alt="Amaida" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/amano.png" alt="Amano" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/gokana.png" alt="Gokana" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/pushi.png" alt="Pushi" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/sombra.png" alt="Sombra" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/soshburger.png" alt="Sosh Burger" loading="lazy"></div>
-        <div class="logo-placeholder"><img src="https://res.cloudinary.com/dxlunrd1f/image/upload/q_auto,f_auto,w_240/puesto-de-palta/logos/sushitown.png" alt="Sushi Town" loading="lazy"></div>
+        ${clientLogos()}
       </div>
       <p style="text-align:center; margin-top:28px; color:rgba(250,248,244,0.65); font-size:13px; letter-spacing:1.5px; text-transform:uppercase;">Y varios más&hellip;&nbsp; :)</p>
     </div>
@@ -1989,6 +1976,7 @@ export function homeHTML(): string {
           <a href="#quienes-somos">Quiénes Somos</a>
           <a href="#como-trabajamos">Cómo trabajamos</a>
           <a href="#preguntas">Preguntas frecuentes</a>
+          <a href="/paltas-para-gastronomia">Gastronomía</a>
           <a href="/blog">Blog</a>
           <a href="#contacto">Contacto</a>
           <a href="#suscripcion">Suscribite</a>
