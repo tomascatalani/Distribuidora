@@ -215,6 +215,7 @@ export function blogListHTML(articles?: Article[]): string {
       width: 36px; height: 36px; object-fit: contain; margin-right: 8px;
     }
     .footer-mini-ig {
+      white-space: nowrap;
       display: flex; align-items: center; gap: 8px;
       font-size: 12px; letter-spacing: 1px; color: rgba(250,248,244,0.7);
       transition: color 0.2s;
@@ -324,6 +325,7 @@ export function blogListHTML(articles?: Article[]): string {
       Puesto de <span>Palta</span>
     </a>
     <div class="footer-mini-social">
+      <a href="/paltas-para-gastronomia" class="footer-mini-ig">Gastronomía</a>
       <a href="${INSTAGRAM_URL}" target="_blank" rel="noopener" class="footer-mini-ig">
         ${INSTAGRAM_ICON}
         @puestodepalta
