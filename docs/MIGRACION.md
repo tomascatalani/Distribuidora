@@ -838,6 +838,14 @@ nadie.
     se conectó el Perfil de Empresa de Google a Metricool: cada nota nueva del blog sale
     como novedad en el perfil (tarea diaria "Perfil de Google: nota nueva", 10:31; lista
     de notas ya avisadas en los archivos del proyecto, `web/perfil-google-novedades.txt`).
+  - 22/12/2026: preguntas frecuentes del inicio y de gastronomía: entregas todos los días
+    menos domingo, sin "te confirmamos el día" ni el 25/12 y el 1/1 (pedidos de Tomás, PR #12
+    y #13).
+  - 27/12/2026: Search Console marcó `/paltas-para-gastronomia` como "Rastreada:
+    actualmente sin indexar" (leída el 26/12, cuatro días después de publicarla). Revisada:
+    sin errores; es normal en una página nueva. Con OK de Tomás (PR #14), cada nota la
+    enlaza desde la caja "Este blog es de Puesto de Palta" y el pie del blog suma
+    "Gastronomía": pasó de 2 a 23 páginas que la enlazan. No volver a validar.
   - Estado al 23/11/2026: hechos los 12 arreglos de Prioridad 1 y casi toda la
     Prioridad 2. Quedan (dependen de Tomás): testimonios en texto, pedido mínimo,
     reemplazar la FAQ por las 15 del Gran Manual Interno si quiere, video horizontal,
