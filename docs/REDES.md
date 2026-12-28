@@ -322,6 +322,45 @@ Creado el 5/11/2026. Actualizar la sección 4 en cada sesión de redes.
     Planificado por Pipi; el carrusel de promos del 20/12 no tiene fila. Lo que viene:
     reacción de Tom del 21/12 en Idea, Reel del 23/12 en Guion listo, nota del 27/12 en
     Borrador en Notion y el Reel de esa nota (28/12) ya grabado.
+  - **28/12/2026** (competidores del 28/11 al 27/12 y la semana del 21 al 27/12).
+    Seguidores: @paltasagrada 57.175 (-24), @lapalteria10 56.151 (+18), @labellapalta
+    8.749 (-8), @frutiverdu 6.967 (sin cambios). La Paltería: 9 Reels y 3 posts en 30
+    días, con 153 likes y 15 comentarios de promedio (157 y 13 la semana anterior). La
+    foto de la palta de 1 kg (5/12) va por 757 interacciones y 77 comentarios (708 y 70).
+    En la semana, 3 Reels: su receta navideña de torta salada (21/12, 113 interacciones y
+    13 comentarios), la cuenta regresiva con Paltín Noel (23/12, 86) y el aviso del sorteo
+    ya hecho (26/12, 29). El de humor con la generación Z (17/12) va por 120. La Bella
+    Palta: 2 posts para negocios (productos de granja y compras de fin de año), 2 y 3
+    likes. Frutiverdu y Palta Sagrada: nada en el feed.
+  - Propios, misma revisión: 12.990 seguidores el 26/12 (-1 desde el 19/12: entraron 13
+    y se fueron 14). Alcance de la cuenta: de 407 a 1.794 por día del 20 al 26/12, con el
+    pico el 21/12 (cámara de frío) y lo más bajo del 24 al 26/12. 4 Reels y 3 carruseles;
+    con anuncios, solo el de promos. Reels: cámara de frío nueva (21/12, 21:02), 1.619, 9
+    comentarios y 11 compartidos (lo segundo propio del mes, después de la reacción);
+    receta con nueces pecán de otra cuenta (23/12, 20 h), 572; video de Navidad (25/12,
+    14:58), 269, con 8 comentarios y 9 compartidos; postre de otra cuenta (26/12, 19:30),
+    341 en un día y medio. Carruseles: "El punto exacto, parte 1" (22/12, 20:50), 1.305
+    sin anuncios y 4 guardados, el primero de diciembre arriba de 450; promos de las
+    Fiestas (20/12), 193 sin pagar y 1.366 con anuncios; poema de Navidad (25/12, 20:56),
+    90. De antes: galletas 2.900 (46 guardados), reacción de Tom 1.765, hummus 3.927, papa
+    gratinada 2.282, Reel de la nota de California 340, receta del 16/12 434, carruseles
+    del 1/12, 8/12 y 15/12 en 306, 384 y 162, post del 17/12 145, stop motion 348.
+    Historias: 18 del 20 al 26/12, unas 39 personas cada una (65 la semana anterior).
+    TikTok: 25 videos del 28/11 al 27/12, unas 385 reproducciones cada uno, y 77
+    seguidores el 26/12.
+  - Sin cambios al plan (28/12). Para el balance del 4/1: el carrusel útil del 22/12
+    llegó a 1.305 y los de las notas, entre 162 y 384; la parte 2 de "El punto exacto"
+    sale el 5/1. La reacción de Tom del 21/12 no salió: ese día fue el Reel de la cámara
+    de frío.
+  - Planilla al 28/12: 33 filas en Publicado y 14 archivos FINAL. Dicen Publicado pero
+    salió otra cosa: el 21/12 (reacción de Tom; salió la cámara de frío) y el 23/12 ("la
+    semana más larga"; salió la receta con nueces pecán). Salieron y siguen en Planificado
+    por Pipi: el 25/12 (Navidad, video y carrusel) y el 26/12 (receta). La nota del 27/12
+    sigue en Borrador en Notion: no se tildó Publicar, no salió en la web y el título
+    sigue sin la tilde de "cómo". Su historia, borrador en Metricool, tampoco salió (se le
+    avisó a Tomás que conviene publicar la nota antes del Reel del 28/12). Lo que viene:
+    el Reel de esa nota (28/12, Grabado), su carrusel (29/12) y "2026 en la palta, en 8
+    números" (31/12), los dos como borradores en Metricool.
 - [x] **Calendario de diciembre 2026 a febrero 2027** (pedido y hecho el 5/11/2026;
   versiones 4 y 5 el 7/11/2026; la 5 está más abajo, en su propio punto).
   - Planilla "Calendario de contenidos PdP — dic 2026 a feb 2027" (desde el 13/11 en REDES >
