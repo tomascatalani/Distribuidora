@@ -493,6 +493,7 @@ export function blogDetailHTML(article: ArticlePage): string {
       margin-right: 8px;
     }
     .footer-mini-ig {
+      white-space: nowrap;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -527,6 +528,8 @@ export function blogDetailHTML(article: ArticlePage): string {
     }
     .negocio-box p { font-size: 15px; color: #333; line-height: 1.6; }
     .negocio-box p strong { color: #0a0a0a; }
+    .negocio-box p a { color: #3d6b4a; text-decoration: underline; text-underline-offset: 3px; }
+    .negocio-box p a:hover { color: #0a0a0a; }
     .negocio-btn {
       flex-shrink: 0; display: inline-flex; align-items: center; gap: 8px;
       background: #4a7c59; color: #faf8f4; padding: 12px 18px; border-radius: 2px;
@@ -602,7 +605,7 @@ export function blogDetailHTML(article: ArticlePage): string {
 
   <!-- Caja del negocio: va afuera del texto, así la nota sigue sin mencionar la marca -->
   <aside class="negocio-box" aria-label="Sobre Puesto de Palta">
-    <p><strong>Este blog es de Puesto de Palta</strong>, una distribuidora que lleva paltas en su punto a restaurantes, cafés y casas de Buenos Aires.</p>
+    <p><strong>Este blog es de Puesto de Palta</strong>, una distribuidora que lleva paltas en su punto a <a href="/paltas-para-gastronomia">restaurantes, cafés</a> y casas de Buenos Aires.</p>
     <a href="${waLink(WA_MSG.blog)}" target="_blank" rel="noopener" class="negocio-btn">${WHATSAPP_ICON}Hacé tu pedido</a>
   </aside>
 
@@ -661,6 +664,7 @@ export function blogDetailHTML(article: ArticlePage): string {
       Puesto de <span>Palta</span>
     </a>
     <div class="footer-mini-social">
+      <a href="/paltas-para-gastronomia" class="footer-mini-ig">Gastronomía</a>
       <a href="${INSTAGRAM_URL}" target="_blank" rel="noopener" class="footer-mini-ig">
         ${INSTAGRAM_ICON}
         @puestodepalta
